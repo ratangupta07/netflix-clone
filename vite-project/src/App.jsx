@@ -1,5 +1,5 @@
 import React from 'react'
-import Home from './Pages/Home/Home'
+import Home from './pages/Home/Home'
 import {Routes,Route} from 'react-router-dom'
 import Login from './pages/Login/Login'
 const App = () => {
